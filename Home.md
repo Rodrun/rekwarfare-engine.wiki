@@ -12,8 +12,8 @@ It is a name of an old game idea I had a long-long time ago. I ended up abandoni
 
 ### Do you think of ever working on this again?
 
-Yeah, maybe, I don't know, I don't feel very committed to this project anymore, but I might update this once in a while. It all depends on my motivation and time.
+~~Yeah, maybe, I don't know, I don't feel very committed to this project anymore, but I might update this once in a while. It all depends on my motivation and time.~~ I will be occasionally updating this project for a while.
 
 ### Why is there not much documentation?
 
-Most of the documentation is in the source code, but if you look at the question above, I'm not really motivated to write a decent documentation of this project...
+Most of the documentation is in the source code, but I may or may not write some eventually.
